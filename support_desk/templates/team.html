@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Team{% endblock %}
+{% block main %}
+<h1>{{ g.user['team'] }}</h1>
+<h2>Members</h2>
+<ul>{% for email in members %}<li>{{ email }}</li>{% endfor %}</ul>
+<h2>Invite code</h2>
+<p><code>{{ g.user['invite_code'] }}</code></p>
+<p>Anyone with this code can join the team and see its tickets.</p>
+{% endblock %}

@@ -130,9 +130,9 @@ def escalation_reasons(triage, subject, description, evidence):
     return reasons
 
 
-def run_triage(subject, description, evidence):
+def run_triage(subject, description, evidence, use_ai=True):
     source = "rules"
-    if os.environ.get("ANTHROPIC_API_KEY"):
+    if use_ai and os.environ.get("ANTHROPIC_API_KEY"):
         try:
             result, source = triage_with_ai(subject, description, evidence), "ai"
         except Exception as error:  # any AI problem must still leave a triaged ticket

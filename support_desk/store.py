@@ -1,12 +1,25 @@
-"""SQLite storage for tickets and their history."""
+"""SQLite storage for teams, users, tickets and their history."""
 
 import json
+import secrets
 import sqlite3
 from datetime import datetime, timedelta, timezone
 
 SCHEMA = """
+CREATE TABLE IF NOT EXISTS teams (
+    id INTEGER PRIMARY KEY,
+    name TEXT NOT NULL,
+    invite_code TEXT NOT NULL UNIQUE
+);
+CREATE TABLE IF NOT EXISTS users (
+    id INTEGER PRIMARY KEY,
+    team_id INTEGER NOT NULL REFERENCES teams(id),
+    email TEXT NOT NULL UNIQUE,
+    password_hash TEXT NOT NULL
+);
 CREATE TABLE IF NOT EXISTS tickets (
     id INTEGER PRIMARY KEY,
+    team_id INTEGER NOT NULL REFERENCES teams(id),
     customer TEXT NOT NULL,
     subject TEXT NOT NULL,
     description TEXT NOT NULL,
@@ -51,16 +64,53 @@ class Store:
         db.execute("PRAGMA foreign_keys = ON")
         return db
 
-    def add(self, customer, subject, description, evidence, triage):
+    def add_user(self, email, password_hash, team_name, invite_code):
+        with self._db() as db:
+            if invite_code:
+                team = db.execute("SELECT id FROM teams WHERE invite_code = ?", [invite_code]).fetchone()
+                if team is None:
+                    raise ValueError("This invite code is not valid.")
+                team_id = team["id"]
+            else:
+                team_id = db.execute("INSERT INTO teams (name, invite_code) VALUES (?, ?)",
+                                     [team_name, secrets.token_urlsafe(12)]).lastrowid
+            return db.execute("INSERT INTO users (team_id, email, password_hash) VALUES (?, ?, ?)",
+                              [team_id, email, password_hash]).lastrowid
+
+    def user_by_email(self, email):
+        with self._db() as db:
+            return db.execute("SELECT id, password_hash FROM users WHERE email = ?", [email]).fetchone()
+
+    def user(self, user_id):
+        with self._db() as db:
+            return db.execute(
+                "SELECT users.email, users.team_id, teams.name AS team, teams.invite_code"
+                " FROM users JOIN teams ON teams.id = users.team_id WHERE users.id = ?", [user_id]).fetchone()
+
+    def members(self, team_id):
+        with self._db() as db:
+            return [row["email"] for row in db.execute("SELECT email FROM users WHERE team_id = ? ORDER BY id", [team_id])]
+
+    def ai_tickets_last_day(self, team_id):
+        """How many tickets the AI triaged for this team in the last 24 hours."""
+        since = (_now() - timedelta(days=1)).isoformat()
+        with self._db() as db:
+            return db.execute(
+                "SELECT count(*) FROM tickets WHERE team_id = ? AND created_at > ?"
+                " AND json_extract(triage, '$.source') = 'ai'", [team_id, since]).fetchone()[0]
+
+    # Every ticket query below also checks the team, so one team can never reach another team's tickets.
+
+    def add(self, team_id, customer, subject, description, evidence, triage):
         now = _now()
         reasons = triage["escalation_reasons"]
         status = "escalated" if reasons else "open"
         due = now + timedelta(hours=TARGET_HOURS[triage["severity"]])
         with self._db() as db:
             ticket_id = db.execute(
-                "INSERT INTO tickets (customer, subject, description, status, severity, category, evidence, triage,"
-                " created_at, due_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
-                (customer, subject, description, status, triage["severity"], triage["category"],
+                "INSERT INTO tickets (team_id, customer, subject, description, status, severity, category, evidence, triage,"
+                " created_at, due_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                (team_id, customer, subject, description, status, triage["severity"], triage["category"],
                  json.dumps(evidence), json.dumps(triage), now.isoformat(), due.isoformat()),
             ).lastrowid
             _event(db, ticket_id, f"Ticket received and triaged by {'AI' if triage['source'] == 'ai' else 'rules'}")
@@ -68,25 +118,24 @@ class Store:
                 _event(db, ticket_id, "Escalated to engineering: " + "; ".join(reasons))
         return ticket_id
 
-    def list(self, status=None):
-        where, values = ("WHERE status = ?", [status]) if status else ("", [])
+    def list(self, team_id):
         with self._db() as db:
             rows = db.execute(
-                f"SELECT * FROM tickets {where} ORDER BY status = 'resolved', due_at", values).fetchall()
+                "SELECT * FROM tickets WHERE team_id = ? ORDER BY status = 'resolved', due_at", [team_id]).fetchall()
         return [_ticket(row) for row in rows]
 
-    def get(self, ticket_id):
+    def get(self, team_id, ticket_id):
         with self._db() as db:
-            row = db.execute("SELECT * FROM tickets WHERE id = ?", [ticket_id]).fetchone()
+            row = db.execute("SELECT * FROM tickets WHERE id = ? AND team_id = ?", [ticket_id, team_id]).fetchone()
             if row is None:
                 return None
             events = db.execute("SELECT at, text FROM events WHERE ticket_id = ? ORDER BY id", [ticket_id]).fetchall()
         return {**_ticket(row), "events": [dict(e) for e in events]}
 
-    def move(self, ticket_id, status, note):
+    def move(self, team_id, user, ticket_id, status, note):
         """Change the status. A ticket can only be resolved with its root cause written down."""
         with self._db() as db:
-            row = db.execute("SELECT status FROM tickets WHERE id = ?", [ticket_id]).fetchone()
+            row = db.execute("SELECT status FROM tickets WHERE id = ? AND team_id = ?", [ticket_id, team_id]).fetchone()
             if row is None:
                 raise LookupError(ticket_id)
             if status not in MOVES[row["status"]]:
@@ -96,7 +145,7 @@ class Store:
             db.execute("UPDATE tickets SET status = ? WHERE id = ?", [status, ticket_id])
             if status == "resolved":
                 db.execute("UPDATE tickets SET root_cause = ? WHERE id = ?", [note, ticket_id])
-            _event(db, ticket_id, f"{row['status']} → {status}" + (f": {note}" if note else ""))
+            _event(db, ticket_id, f"{user}: {row['status']} → {status}" + (f". {note}" if note else ""))
 
 
 class _ClosingConnection(sqlite3.Connection):

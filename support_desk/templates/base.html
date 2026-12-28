@@ -9,7 +9,13 @@
 <body>
   <header>
     <a class="brand" href="{{ url_for('index') }}">Support Desk</a>
-    <a class="button" href="{{ url_for('new_ticket') }}">New ticket</a>
+    {% if g.user %}
+    <nav class="account" aria-label="Account">
+      <a href="{{ url_for('team') }}">{{ g.user['team'] }}</a>
+      <form method="post" action="{{ url_for('logout') }}"><button>Log out</button></form>
+      <a class="button" href="{{ url_for('new_ticket') }}">New ticket</a>
+    </nav>
+    {% endif %}
   </header>
   <main>{% block main %}{% endblock %}</main>
 </body>
