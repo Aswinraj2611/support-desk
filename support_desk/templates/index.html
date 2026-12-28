@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block main %}
+<h1>Tickets</h1>
+<nav class="filters" aria-label="Filter by status">
+  <a href="{{ url_for('index') }}" {% if not status %}aria-current="page"{% endif %}>All <b>{{ total }}</b></a>
+  {% for s in statuses %}
+  <a href="{{ url_for('index', status=s) }}" {% if status == s %}aria-current="page"{% endif %}>{{ s|capitalize }} <b>{{ counts[s] }}</b></a>
+  {% endfor %}
+</nav>
+{% if overdue %}<p class="notice">{{ overdue }} past the reply target</p>{% endif %}
+{% if tickets %}
+<div class="scroll">
+<table>
+  <thead><tr><th>Ticket</th><th>Severity</th><th>Category</th><th>Status</th><th>Reply by</th></tr></thead>
+  <tbody>
+  {% for t in tickets %}
+  <tr>
+    <td><a href="{{ url_for('show_ticket', ticket_id=t.id) }}">{{ t.subject }}</a><br><small>{{ t.customer }}</small></td>
+    <td><span class="tag {{ t.severity }}">{{ t.severity }}</span></td>
+    <td>{{ t.category }}</td>
+    <td>{{ t.status }}</td>
+    <td>{{ t.due_at|when }}{% if t.overdue %}<br><strong class="late">Late</strong>{% endif %}</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% else %}
+<p>No tickets here yet.</p>
+{% endif %}
+{% endblock %}

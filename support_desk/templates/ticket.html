@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% block title %}#{{ t.id }} {{ t.subject }}{% endblock %}
+{% block main %}
+<p><small>#{{ t.id }} · {{ t.customer }} · {{ t.created_at|when }}</small></p>
+<h1>{{ t.subject }}</h1>
+<p><span class="tag {{ t.severity }}">{{ t.severity }}</span> {{ t.category }} · {{ t.status }} · reply by {{ t.due_at|when }}{% if t.overdue %} <strong class="late">Late</strong>{% endif %}</p>
+<p class="text">{{ t.description }}</p>
+
+<section>
+  <h2>Triage <small>by {{ 'AI, check before using' if t.triage.source == 'ai' else 'rules' }}</small></h2>
+  <p>{{ t.triage.summary }}</p>
+  <h3>Likely cause</h3>
+  <p>{{ t.triage.likely_cause }}</p>
+  <h3>Next steps</h3>
+  <ol>{% for step in t.triage.next_steps %}<li>{{ step }}</li>{% endfor %}</ol>
+  {% if t.triage.escalation_reasons %}
+  <h3>Why it was escalated</h3>
+  <ul>{% for reason in t.triage.escalation_reasons %}<li>{{ reason }}</li>{% endfor %}</ul>
+  {% endif %}
+  <h3>Reply draft</h3>
+  <p class="text draft">{{ t.triage.reply_draft }}</p>
+</section>
+
+{% if t.evidence.network %}
+<section>
+  <h2>Network</h2>
+  <p>{{ t.evidence.network.total }} requests, {{ t.evidence.network.failed|length }} failed, {{ t.evidence.network.slow|length }} slow</p>
+  {% for title, rows in [('Failed', t.evidence.network.failed), ('Slow', t.evidence.network.slow)] if rows %}
+  <h3>{{ title }}</h3>
+  <div class="scroll"><table>
+    <thead><tr><th>Status</th><th>Request</th><th>Time</th></tr></thead>
+    <tbody>{% for r in rows %}<tr><td>{{ r.status or 'No answer' }}</td><td class="code">{{ r.method }} {{ r.url }}</td><td>{{ r.ms }} ms</td></tr>{% endfor %}</tbody>
+  </table></div>
+  {% endfor %}
+</section>
+{% endif %}
+
+{% if t.evidence.log %}
+<section>
+  <h2>Log</h2>
+  <p>{{ t.evidence.log.errors }} errors, {{ t.evidence.log.warnings }} warnings</p>
+  {% if t.evidence.log.groups %}
+  <div class="scroll"><table>
+    <thead><tr><th>Times</th><th>Example</th></tr></thead>
+    <tbody>{% for g in t.evidence.log.groups %}<tr><td>{{ g.count }}</td><td class="code">{{ g.example }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  {% endif %}
+</section>
+{% endif %}
+
+{% if t.root_cause %}<section><h2>Root cause</h2><p class="text">{{ t.root_cause }}</p></section>{% endif %}
+
+<section>
+  <h2>Update</h2>
+  {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+  <form method="post" action="{{ url_for('move_ticket', ticket_id=t.id) }}">
+    <label>Note (the root cause, when resolving) <textarea name="note" rows="3" maxlength="2000"></textarea></label>
+    <div class="actions">{% for m in moves %}<button name="status" value="{{ m }}">{{ {'open': 'Open', 'waiting': 'Wait for customer', 'escalated': 'Escalate', 'resolved': 'Resolve'}[m] }}</button>{% endfor %}</div>
+  </form>
+</section>
+
+<section>
+  <h2>History</h2>
+  <ul class="history">{% for e in t.events %}<li><small>{{ e.at|when }}</small><br>{{ e.text }}</li>{% endfor %}</ul>
+</section>
+{% endblock %}

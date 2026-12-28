@@ -1,0 +1,5 @@
+2026-12-28 10:02:11 INFO checkout started order=5521
+2026-12-28 10:02:14 ERROR payments TimeoutError: gateway did not answer in 3000 ms order=5521
+2026-12-28 10:03:40 ERROR payments TimeoutError: gateway did not answer in 3000 ms order=5524
+2026-12-28 10:04:02 WARNING stock low item=88
+2026-12-28 10:05:19 ERROR payments TimeoutError: gateway did not answer in 3000 ms order=5530
