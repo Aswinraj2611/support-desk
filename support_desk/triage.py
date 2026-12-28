@@ -65,13 +65,29 @@ def triage_with_ai(subject, description, evidence):
     return result["parsed"]
 
 
+# Checked from top to bottom: the first match decides the category.
 KEYWORDS = [
-    ("security", r"hack|breach|leak|stolen|phishing|someone else'?s (?:account|data|order)"),
-    ("payment", r"payment|paid|refund|invoice|checkout|charged|card"),
-    ("login", r"log ?in|sign ?in|password|otp|locked out"),
-    ("performance", r"slow|timeout|timed out|loading|hangs|freez"),
-    ("bug", r"error|broken|crash|not working|doesn'?t work|fail|blank"),
+    ("security",
+     r"hack|breach|leak|stole|phishing|scam|malware|virus|unauthori[sz]ed"
+     r"|(?:someone else|another (?:customer|user|person|patient|client|company))'?s"
+     r"|(?:unknown|strange|unfamiliar|suspicious) (?:\w+ )?(?:log ?in|sign ?in|user|admin|account|device)"
+     r"|public link|without (?:an? )?(?:account|password|log ?in)"
+     r"|(?:redirect\w*|sent|taken) to an? (?:\w+ )?(?:web ?)?site"),
+    ("payment",
+     r"payment|paid|refund|invoice|bill\b|receipt|checkout|charged|card\b|transaction|upi\b|money"
+     r"|reimburs|rebate|restitution|compensation"),
+    ("login",
+     r"log(?:ged|ging)? ?(?:in|out)\b|sign(?:ed|ing)? ?(?:in|out)\b|password|passcode|pwd|otp\b|pin\b|pass of my"
+     r"|(?:access|profile) key|locked out|into my account|registered with"),
+    ("performance",
+     r"slow|time(?:s|d)? ?out|loading|hangs|freez|buffering|spinning|never (?:finish|end|load)"),
+    ("bug",
+     r"error|broken|crash|fail|blank|duplicate|nothing happens"
+     r"|not working|(?:does|do|did)(?: not|n'?t) (?:open|work|load|show|save|appear)|can(?:not|'?t) (?:upload|save|open|send)"),
 ]
+
+HOW_TO = re.compile(r"\s*(?:how|can|could|where|what|which|when|is there|are there|do you|request)\b", re.I)
+READ_FIRST = "No rule matched this ticket. Read it in full now, in case it is urgent."
 
 
 def triage_with_rules(subject, description, evidence):
@@ -81,6 +97,7 @@ def triage_with_rules(subject, description, evidence):
     failed = evidence.get("network", {}).get("failed", [])
     server_errors = [r for r in failed if r["status"] >= 500]
     log_groups = evidence.get("log", {}).get("groups", [])
+    unclear = category is None and not failed and not log_groups and not HOW_TO.match(subject)
     if category is None:
         category = "bug" if failed or log_groups else "question"
 
@@ -88,6 +105,8 @@ def triage_with_rules(subject, description, evidence):
                 "performance": "medium", "bug": "medium", "question": "low"}[category]
     if server_errors and severity == "medium":
         severity = "high"
+    if unclear:
+        severity = "medium"
 
     if server_errors:
         r = server_errors[0]
@@ -99,7 +118,8 @@ def triage_with_rules(subject, description, evidence):
     else:
         cause = "Not enough evidence yet."
 
-    steps = ["Reproduce the problem with the same page and browser."]
+    steps = [READ_FIRST] if unclear else []
+    steps += ["Reproduce the problem with the same page and browser."]
     if "network" not in evidence:
         steps.append("Ask the customer for a HAR file from the browser's Network tab.")
     if "log" not in evidence:

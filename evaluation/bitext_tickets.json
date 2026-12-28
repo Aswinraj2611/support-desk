@@ -1,0 +1,1298 @@
+[
+ {
+  "subject": "I donot know how to recover my pwd",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "how can I recover my account password?",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "someone stole my profile PIN, how can I reset it?",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "problem with a forgotten access key",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "is it possible to restore my profile key?",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "I cannot retrieve my account key",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "I need help to recover my profile key",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "I don't know what I have to do to erset my user account pass",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "have problems with the lost PIN code",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "is it possible to reset my user account key?",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "can you help me to restore the pass of my account?",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "csn ya help me reset the password of my account",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "i dont know how i can reset the pass of my account",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "assistance restoring my user account access key",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "need help resetting the password of my user account",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "I lost my user PIN, what do I have to do to reset it?",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "I do not know what I need tp do to recover my user pwd",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "have a problem with tge pin code retrieval",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "I can't remember my account password, where to reset it?",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "what do I need to do to reset my user profile PIN code?",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "sasistance resetting the PIN code of my account",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "assistance to restore the PIN of my account",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "can you help me restore my profile access key?",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "how to reset my account pwd",
+  "description": "",
+  "category": "login",
+  "topic": "recover_password"
+ },
+ {
+  "subject": "need to report an issue with paymentr",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "notify of payment issue",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "I am trying to inform of a trouble with online payment",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "is it possibe to inform of errors with payment?",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "help regarding payments",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "I want to inform of troubles with payments",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "my card was declined, inform of an error with payments",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "reporting trouble with payments",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "I want assistance to notify of troubles with online payments",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "i dot know what to do to notify of damn payment issues",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "where do I inform of errors with online payments?",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "I don't know what to do to inform of problems with payment",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "what do I need to do to inform of isues with payments?",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "can uhelp me report problems with payments",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "I can't pay, how do I inform of payment errors?",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "I can't pay, I need help to inform of problems with payment",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "I can't pay, can you help me notifying of payment errors?",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "i try to inform of problems with online payments",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "i canr pay can ya help me report issues with online payment",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "I am trying to notify of problems with online payment",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "where could I inform of an issue with online payment?",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "want help to notify of troubles with online payment",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "could uhelp me report a trouble with online payment",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "i want help to report a payment issue",
+  "description": "",
+  "category": "payment",
+  "topic": "payment_issue"
+ },
+ {
+  "subject": "I would like to get a compensation of my money",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "how to ask for a restitution of my money",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "where can i get compensations of my money",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "I do not know how to obtain a restitution of my money",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "i need assistance to obtain rebates of my money",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "I'd like to obtain an reimbursement of money",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "where to obtain a restitution of money",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "how to request reimbursements of my money",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "i dont know what i need to do to receive a rebate",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "i want assistance obtaining a compensation of money",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "assistance obtaining a refund of money",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "help me to get a rebate",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "assistance demanding restitutions of money",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "what do I have to do to request a restitution of money?",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "I would like to request a refund",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "where to get a restitution of my money?",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "i do not know what i need to do to get retsitutions of money",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "can you help me to ask for compensations?",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "I do not know how I could receive an reimbursement of money",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "how long until I obtain a refund of money?",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "i want assistance requesting reimbursements",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "want assistance getting a rebate",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "I have got to request a restitution of my money",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "I want assistance to demand reimbursements of money",
+  "description": "",
+  "category": "payment",
+  "topic": "get_refund"
+ },
+ {
+  "subject": "help checking the status of the refund",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "I need to see if there are any updates on the rebate",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "help to check the compensation current status",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "want help to check the restitution status",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "i dont know how to track my refund",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "what do I have to do to check the status of the rebate?",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "I would like to track the restitution",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "help me check the status of my reimbursement",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "could ya help me checking the current status of my refund",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "want help to check my reimbursement current status",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "want help to track the reimbursement",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "how to see the status of the compensation?",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "I do not know what I need to do to track the restitution",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "show status of refund",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "can you help me check if there are any news on my refund?",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "i cant check if there is anything new on my restitution",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "i do not know what to do to check the restitution status",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "I want to see my refund current status, help me",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "how do I see if there are any updates on my compensation?",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "where to see if there are any updates on my restitution",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "how to check if there is anything wrong with my rebate?",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "I have to track my compensation, can you help me?",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "i try to see if there are any updates on my refund",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "what do I have to do to see my compensation current status?",
+  "description": "",
+  "category": "payment",
+  "topic": "track_refund"
+ },
+ {
+  "subject": "I don't know what I have to do to get the bill #85632",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "I need assistance downloading invoice #12588",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "what od i have to do to download bill #00108",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "i dont know what i need to do to download my bill #85632",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "i dont know what i have to do to download bill #85632",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "want help downloading the invoice #00108",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "I do not know what I have to do to download invoice #12588",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "need help downloading my bill #37777",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "I do not know what I need to do to download my bill #37777",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "how to get invoice #00108?",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "i dont know what i need to do to download my inovice #00108",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "I need assistance to download my invoice #12588",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "I need assistance to dfownload my invoice #37777",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "what do I need to do to download my invoice #37777?",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "can you help me getting bill #85632?",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "I cannot find my invoice #12588, will you mail it to me?",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "I want help to download the invoice #85632",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "download bill #00108",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "i dont know what i need to do to get the invoice #85632",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "what do i have to do to downlpoad my bill #12588",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "i do not know what i need to do to download the bill #37777",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "i do not know what to do to download the bioll #85632",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "mail me bill #37777",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "getting invoice #12588",
+  "description": "",
+  "category": "payment",
+  "topic": "get_invoice"
+ },
+ {
+  "subject": "i dont know how i can see when will my article arrive",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "help to see how long it takes for the delivery to arrive",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "how do i check  when will my parcel arrive",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "where to check when will my product arrive?",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "i want assistance to check how soon can i expect my item",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "I am calling to see how long the shipping takes",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "can i check when my package is gonna arrive",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "need help checking how long it takes for the item to arrive",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "want help checking how soon can i expect my shipment",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "tell me more about shipping period",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "where to check when my item is going to arrive?",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "what is the delivery period for this parcel",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "where do i check how soon can i expect my product",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "i want help to check when will my product arrive",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "help me seeing how soon can I expect my parcel",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "need to see when will my parcel arrive",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "I have to see how long it takes for my product to arrive",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "help me to check how soon can I expect the damn article",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "need assistance to see how soon can I expect theorder",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "how can I check how soon can I expect the article?",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "I need to see when my order is going to arrive, help me",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "can you help me seeing when my article is going to arrive?",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "where to check how long it takes for my delivery to arrive",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "I call to see how long it takes for my package to arrive",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_period"
+ },
+ {
+  "subject": "need to check what methods for delivery i can choose help me",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "help me to check what shipping methods you offer",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "would it be possible to see what shipping options are there?",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "where do I see what shipping options I can choose?",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "I want to check what methods for delivery you offer",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "want assistance checking what shipment methods i have",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "how to check what delivery methods I have?",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "need to see what shipment options are there how to do it",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "help me seeing what delivery options I can choose",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "how to see the methods for delivery",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "help me check what shipping methods are available",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "I am calling to check what bloody shipping methods I have",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "where can i see the methods for shipping",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "where could I get information about the delivery methods?",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "find information about the methods for shipment",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "i want assistance to check the methods for shipping",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "I call to see the shipping methods",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "I would like to see what shipment methods I have, help me",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "I want help to check the methods for delivery",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "where do I see what fucking shipment methods are there?",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "I want help to check what shipping methods are available",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "I have to check what shipping methods I can choose",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "where do I see what methods for delivery are available?",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "can I check the damn delivery methods?",
+  "description": "",
+  "category": "question",
+  "topic": "delivery_options"
+ },
+ {
+  "subject": "I cannot talk to a person",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "speaking with assistant",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "ya are not helpful could i speak with a fucking human agent",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "i dont know how to chat with someone",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "I do not know what I ned to do to speak with an agent",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "I do not know what I need to do to talk with an assistant",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "want  assistance chatting with somebody",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "I can't talk with a person",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "can you help me speaking with a live agent?",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "I can't speak with a live agent",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "i want assistance talking with an assistant",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "i want assistance talking with somebody",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "I want asisstance to speak with a person",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "I need help to talk with a live agent",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "I try to chat with somebody",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "I don't know how I can contact an sasistant",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "ned to speak with somebody",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "i cannot understand ui want assistance to chat with an agent",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "I have got to speak to an operator",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "I'd like to chat withan assistant",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "I want assistance to contact somebody",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "I do not know what I have to dp to chat with an agent",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "I don't understand you, I need help talking to a person",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "I don't know what to do to speak to an assistant",
+  "description": "",
+  "category": "question",
+  "topic": "contact_human_agent"
+ },
+ {
+  "subject": "I want help receoving the newsletter",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "help me sign up to ur company newsletter",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "where do i receive ur company newsletter",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "I need assistance unsubscribing to the company newsletter",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "i do not know how i can  sign up to ur company newsletter",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "I want information about cancel my newsletter subscription",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "i cant subscribe to the damn company newsletter",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "i need help recfeiving ur company newsletter",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "I want to receive the company newsletter, how to do it?",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "cancel subscription to ur newsletter",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "i need assistance receiving ur newsletter",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "I would like to sign up to the corporate newsletter",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "give me inormation about my subscription to your newsletter",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "could ya help me to unsubscribe from ur company newsletter",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "I have got to subscribe to your newsletter, how can I do it?",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "I can't sign up to the company newsletter",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "I want to unsubscribe from thd company newsletter",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "can i subscribe to ur corporate newsletter",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "assistance subscribing to your newsletter",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "can you help me cancel my subscription to the newsletter?",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "need help to unsubscribe from your corporate newsletter",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "I need help unsubscribing from your newsletter",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "I want help subscribing to your corporate newsletter",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ },
+ {
+  "subject": "I have got to subscribe to the corporate newsletter, help me",
+  "description": "",
+  "category": "question",
+  "topic": "newsletter_subscription"
+ }
+]

@@ -30,6 +30,21 @@ Open http://127.0.0.1:5000 and create an account. To try it, create a ticket wit
 
 For AI triage, set `ANTHROPIC_API_KEY` before starting. Each ticket is then one paid API call. The model is `claude-opus-5-6`, which needs 30-day data retention; set `SUPPORT_DESK_MODEL` to use another one.
 
+## How good is the triage?
+
+Measured without AI on tickets that were not used to improve the rules:
+
+| Tickets | First rules | Current rules |
+|---|---|---|
+| 108 from the public [Bitext dataset](https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset) | 67% | 96% |
+| 30 sample tickets written for this project | 57% | 60% |
+
+- Keyword rules do well on common requests and poorly on problems described in free words. In the sample tickets they noticed only 1 of 5 security problems.
+- Because of this, a ticket that matches no rule is marked for a person to read at once. This was added after the measurement.
+- The AI triage has not been measured yet. `python evaluation/evaluate.py --ai` does it, with one paid API call for each ticket.
+
+[RESULTS.md](evaluation/RESULTS.md) has the numbers for each category. The sample tickets are made up, by the same author as the rules.
+
 ## Put it online
 
 The `Dockerfile` runs the app on port 8000 and keeps its data in `/data`, which needs a permanent disk. Run one copy only, because it uses SQLite.
@@ -60,6 +75,10 @@ The tests use a local stand-in for the Claude API, so they cost nothing. GitHub 
 | `support_desk/store.py` | SQLite storage and status changes |
 
 `GET /api/tickets` and `GET /api/tickets/<id>` return the same data as JSON to a logged-in user.
+
+## Data
+
+`evaluation/bitext_tickets.json` is a sample of 216 tickets from the Bitext dataset, changed to this app's categories, under the [Community Data License Agreement, Sharing 1.0](evaluation/BITEXT-LICENSE.txt). `evaluation/sample_tickets.json` was written for this project.
 
 ## Limits
 

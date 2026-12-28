@@ -1,0 +1,302 @@
+[
+ {
+  "subject": "I can't get into my account",
+  "description": "It keeps saying my details are incorrect, but I am sure they are right.",
+  "category": "login"
+ },
+ {
+  "subject": "Password reset email never arrives",
+  "description": "I asked for it four times since morning and checked the spam folder.",
+  "category": "login"
+ },
+ {
+  "subject": "OTP comes too late",
+  "description": "By the time the code reaches my phone it has already expired.",
+  "category": "login"
+ },
+ {
+  "subject": "Locked out after changing my phone",
+  "description": "My authenticator app was on the old phone.",
+  "category": "login"
+ },
+ {
+  "subject": "Sign in button does nothing",
+  "description": "I enter my email and press the button. The page stays the same.",
+  "category": "login"
+ },
+ {
+  "subject": "New staff member cannot access the portal",
+  "description": "I created her account yesterday and she says it does not accept her.",
+  "category": "login"
+ },
+ {
+  "subject": "Logged out every few minutes",
+  "description": "I have to enter my details again and again while filling the form.",
+  "category": "login"
+ },
+ {
+  "subject": "Cannot log in with Google",
+  "description": "It returns to the first page after I choose my account.",
+  "category": "login"
+ },
+ {
+  "subject": "Forgot which email I registered with",
+  "description": "Please help me find my account so I can get in.",
+  "category": "login"
+ },
+ {
+  "subject": "Parents cannot sign in to the school app",
+  "description": "About twenty parents called us today about this.",
+  "category": "login"
+ },
+ {
+  "subject": "Charged twice for one order",
+  "description": "My bank statement shows two debits of 1,499 on the same day.",
+  "category": "payment"
+ },
+ {
+  "subject": "Refund has not reached me",
+  "description": "You approved it two weeks ago.",
+  "category": "payment"
+ },
+ {
+  "subject": "Checkout stops at the last step",
+  "description": "Customers fill in the address and then cannot pay.",
+  "category": "payment"
+ },
+ {
+  "subject": "Invoice shows the wrong GST number",
+  "description": "We need a corrected copy for our accounts.",
+  "category": "payment"
+ },
+ {
+  "subject": "UPI transaction pending since yesterday",
+  "description": "Money left my account but the order is not confirmed.",
+  "category": "payment"
+ },
+ {
+  "subject": "Card declined although it works elsewhere",
+  "description": "I tried two different cards.",
+  "category": "payment"
+ },
+ {
+  "subject": "Need a receipt for last month",
+  "description": "Our auditor is asking for it.",
+  "category": "payment"
+ },
+ {
+  "subject": "Subscription renewed after I cancelled",
+  "description": "Please return the amount.",
+  "category": "payment"
+ },
+ {
+  "subject": "Coupon applied but full price taken",
+  "description": "The discount showed on the screen before I paid.",
+  "category": "payment"
+ },
+ {
+  "subject": "EMI option missing on the payment page",
+  "description": "It was there last week.",
+  "category": "payment"
+ },
+ {
+  "subject": "Website is very slow today",
+  "description": "Each page takes almost a minute.",
+  "category": "performance"
+ },
+ {
+  "subject": "Reports page keeps spinning",
+  "description": "I waited ten minutes and gave up.",
+  "category": "performance"
+ },
+ {
+  "subject": "App hangs when I open the gallery",
+  "description": "I have to close it and start again.",
+  "category": "performance"
+ },
+ {
+  "subject": "Search takes forever",
+  "description": "It was quick before the last update.",
+  "category": "performance"
+ },
+ {
+  "subject": "Dashboard times out in the morning",
+  "description": "Around 9 am, when everyone starts work.",
+  "category": "performance"
+ },
+ {
+  "subject": "Images load one by one, very slowly",
+  "description": "Our customers leave before they see the products.",
+  "category": "performance"
+ },
+ {
+  "subject": "Export of 5,000 rows never finishes",
+  "description": "Smaller exports are fine.",
+  "category": "performance"
+ },
+ {
+  "subject": "Site lags on mobile data",
+  "description": "On office Wi-Fi it is okay.",
+  "category": "performance"
+ },
+ {
+  "subject": "Video preview keeps buffering",
+  "description": "My connection is fast, other sites are fine.",
+  "category": "performance"
+ },
+ {
+  "subject": "Saving a form takes 40 seconds",
+  "description": "It does save in the end.",
+  "category": "performance"
+ },
+ {
+  "subject": "Contact form shows an error",
+  "description": "It says something went wrong after I press send.",
+  "category": "bug"
+ },
+ {
+  "subject": "Banner image is broken on the home page",
+  "description": "Only a small icon is shown.",
+  "category": "bug"
+ },
+ {
+  "subject": "Menu does not open on iPhone",
+  "description": "It works on Android.",
+  "category": "bug"
+ },
+ {
+  "subject": "Total is wrong in the cart",
+  "description": "Two items of 500 show as 500.",
+  "category": "bug"
+ },
+ {
+  "subject": "Page is blank after the update",
+  "description": "Only the header is visible.",
+  "category": "bug"
+ },
+ {
+  "subject": "Dates appear one day early",
+  "description": "I choose 12 March and it saves 11 March.",
+  "category": "bug"
+ },
+ {
+  "subject": "Cannot upload a PDF",
+  "description": "The button turns grey and nothing happens.",
+  "category": "bug"
+ },
+ {
+  "subject": "Tamil text shows as boxes",
+  "description": "English is fine.",
+  "category": "bug"
+ },
+ {
+  "subject": "Duplicate products in the list",
+  "description": "Every product appears two times since Monday.",
+  "category": "bug"
+ },
+ {
+  "subject": "Filter by size is not working",
+  "description": "It shows all sizes whatever I choose.",
+  "category": "bug"
+ },
+ {
+  "subject": "I can see another customer's orders",
+  "description": "I opened my order page and it had someone else's name and address.",
+  "category": "security"
+ },
+ {
+  "subject": "Our site was hacked",
+  "description": "The home page shows a message we did not write.",
+  "category": "security"
+ },
+ {
+  "subject": "Strange admin user appeared",
+  "description": "Nobody in our team created it.",
+  "category": "security"
+ },
+ {
+  "subject": "Got an email asking for my password in your name",
+  "description": "The link goes to a different website.",
+  "category": "security"
+ },
+ {
+  "subject": "Customer list found on a public link",
+  "description": "Anyone can open it without an account.",
+  "category": "security"
+ },
+ {
+  "subject": "Someone changed my email address",
+  "description": "I did not do this and now I get no messages.",
+  "category": "security"
+ },
+ {
+  "subject": "Unknown logins from another country",
+  "description": "My account history shows them last night.",
+  "category": "security"
+ },
+ {
+  "subject": "API key was posted in our public code",
+  "description": "Please tell us what to do.",
+  "category": "security"
+ },
+ {
+  "subject": "Visitors are sent to a gambling site",
+  "description": "It happens when they click any product.",
+  "category": "security"
+ },
+ {
+  "subject": "Former employee still has access",
+  "description": "He left in October and downloaded files yesterday.",
+  "category": "security"
+ },
+ {
+  "subject": "How do I change the banner photo?",
+  "description": "I want to use a new photo on the home page.",
+  "category": "question"
+ },
+ {
+  "subject": "Can I add a second language?",
+  "description": "We would like Tamil and English.",
+  "category": "question"
+ },
+ {
+  "subject": "Where do I find the visitor count?",
+  "description": "I want to show it to my manager.",
+  "category": "question"
+ },
+ {
+  "subject": "What are your support hours?",
+  "description": "We may need help on Sunday.",
+  "category": "question"
+ },
+ {
+  "subject": "Can you add a WhatsApp button?",
+  "description": "Many customers ask for it.",
+  "category": "question"
+ },
+ {
+  "subject": "How many products can I add?",
+  "description": "We plan to list about 800.",
+  "category": "question"
+ },
+ {
+  "subject": "Do you offer training for new staff?",
+  "description": "Two people are joining next week.",
+  "category": "question"
+ },
+ {
+  "subject": "Request to change our phone number on the site",
+  "description": "The new number is on our letterhead.",
+  "category": "question"
+ },
+ {
+  "subject": "Is there a mobile app?",
+  "description": "Our team works outside the office.",
+  "category": "question"
+ },
+ {
+  "subject": "Which image size is best for products?",
+  "description": "Ours look cropped.",
+  "category": "question"
+ }
+]
